@@ -24,8 +24,243 @@ Execute the program using runserver command.
 
 # PROGRAM
 ```
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Time Table</title>
+
+    <style>
+
+        body{
+            background-color:#f0f0f0;
+            font-family:"Times New Roman", serif;
+        }
+
+        .college-header{
+            text-align:center;
+            margin-bottom:20px;
+        }
+
+        .college-header h1{
+            color:#1a3ea1;
+            font: size 30px;
+            margin:0;
+        }
+
+        .auto{
+            display:inline-block;
+            background:red;
+            color:white;
+            padding:8px 15px;
+            font-weight:bold;
+            margin:5px;
+        }
+
+        .tnea{
+            display:inline-block;
+            background:#1a3ea1;
+            color:white;
+            padding:8px 15px;
+            font-weight:bold;
+            margin:5px;
+        }
+
+        .college-header h3{
+            color:#1a3ea1;
+            margin-top:8px;
+        }
+
+        h2{
+            text-align:center;
+        }
+
+        table{
+            width:75%;
+            margin:auto;
+            border-collapse:collapse;
+            margin-top:20px;
+        }
+
+        .timetable th,
+        .timetable td{
+            border:2px solid black;
+            padding:4px;
+            font-size: 12px
+            text-align:center;
+        }
+
+        .timetable th{
+            background-color:yellow;
+        }
+
+        .timetable td{
+            background-color:#22dede;
+        }
+
+        .lunch{
+            writing-mode:vertical-rl;
+            text-orientation:upright;
+            font-weight:bold;
+            letter-spacing:3px;
+        }
+
+        .subject-table{
+            width:75%;
+            margin:auto;
+            border-collapse:collapse;
+        }
+
+        .subject-table th,
+        .subject-table td{
+            border:2px solid black;
+            padding:4px;
+            font-size:12px;
+            background-color:white;
+            text-align:left;
+        }
+
+        .subject-table th{
+            text-align:center;
+            font-weight:bold;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="college-header">
+
+        <h1>SAVEETHA ENGINEERING COLLEGE</h1>
+
+        <span class="auto">AUTONOMOUS</span>
+
+        <span class="tnea">TNEA CODE 1216</span>
+
+        <h3>Approved by AICTE | Affiliated to Anna University</h3>
+
+    </div>
+
+    <h2>SLOT TIME TABLE - SHEVANTHINI B (26018902)</h2>
+
+    <table class="timetable">
+
+        <tr>
+            <th>Days</th>
+            <th>08:00-09:29</th>
+            <th>09:45-11:14</th>
+            <th>11:15-01:14</th>
+            <th>01:15-02:44</th>
+            <th>03:00-04:29</th>
+        </tr>
+
+        <tr>
+            <th>MONDAY</th>
+            <td>Fundamentals of Web Application Development</td>
+            <td>Digital Electronics</td>
+
+            <td rowspan="6" class="lunch">
+                Lunch Break
+            </td>
+
+            <td>Productivity Hour</td>
+            <td>Nil</td>
+        </tr>
+
+        <tr>
+            <th>TUESDAY</th>
+            <td>Fundamentals of Web Application Development</td>
+            <td>Python Programming</td>
+            <td>Calculus and Matrix Algebra</td>
+            <td>Nil</td>
+        </tr>
+
+        <tr>
+            <th>WEDNESDAY</th>
+            <td>Calculus and Matrix Algebra</td>
+            <td>Productivity Hour</td>
+            <td>Productivity Hour</td>
+            <td>Nil</td>
+        </tr>
+
+        <tr>
+            <th>THURSDAY</th>
+            <td>Digital Electronics</td>
+            <td>Python Programming</td>
+            <td>Engineering Design and Modelling</td>
+            <td>Nil</td>
+        </tr>
+
+        <tr>
+            <th>FRIDAY</th>
+            <td>Engineering Design and Modelling</td>
+            <td>Python Programming</td>
+            <td>Productivity Hour</td>
+            <td>Nil</td>
+        </tr>
+
+        <tr>
+            <th>SATURDAY</th>
+            <td>Engineering Mechanics and Product Development</td>
+            <td>Engineering Mechanics and Product Development</td>
+            <td>Fundamentals of Web Application Development</td>
+            <td>Nil</td>
+        </tr>
+
+    </table>
+
+    <br><br>
+
+    <table class="subject-table">
+
+        <tr>
+            <th>S.No.</th>
+            <th>Subject Name</th>
+        </tr>
+
+        <tr>
+            <td>19AI414</td>
+            <td>Fundamentals of Web Application Development</td>
+        </tr>
+
+        <tr>
+            <td>19EE404</td>
+            <td>Digital Electronics</td>
+        </tr>
+
+        <tr>
+            <td>19AI301</td>
+            <td>Python Programming</td>
+        </tr>
+
+        <tr>
+            <td>19MA201</td>
+            <td>Calculus and Matrix Algebra</td>
+        </tr>
+
+        <tr>
+            <td>19AI302</td>
+            <td>Engineering Design and Modelling</td>
+        </tr>
+
+        <tr>
+            <td>19AI303</td>
+            <td>Engineering Mechanics and Product Development</td>
+        </tr>
+
+        <tr>
+            <td>-</td>
+            <td>Productivity Hour</td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
 ```
 # OUTPUT
+<img width="1920" height="1020" alt="Screenshot 2026-12-11 220724" src="https://github.com/user-attachments/assets/7c6c8cea-d533-499d-8410-dc614f2ef208" />
 
 # RESULT
 The program for creating slot timetable using basic HTML tags is executed successfully.
